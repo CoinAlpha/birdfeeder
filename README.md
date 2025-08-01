@@ -44,7 +44,7 @@ To install library for development in conda environment, run
 ./install
 ```
 
-Alternativelly (preferred), you can use poetry env:
+Alternatively (preferred), you can use poetry env:
 
 ```
 poetry install
